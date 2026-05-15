@@ -33,7 +33,7 @@ AXI4-Lite 인터페이스를 가진 I2C Master 페리페럴에 대한 체계적�
 ## 📁 프로젝트 구조
 
 ```
-microblaze_axi_spi_uvm/
+0504_micro_i2c/
 ├── rtl/
 │   └── axi_i2c_master/
 │       ├── axi_i2c_top.sv
